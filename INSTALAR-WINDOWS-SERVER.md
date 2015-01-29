@@ -64,3 +64,9 @@ MUY IMPORTANTE TENER BIEN LA ZONA HORARIA:
 
 ![](http://grabilla.com/0511d-1e330a37-25b4-41dd-8650-acfe16f33e74.png)
 
+Conexión de Area de red.
+
+![](http://grabilla.com/0511d-223ffdb8-1edd-4187-9835-4ebe67aff822.png)
+
+
+
