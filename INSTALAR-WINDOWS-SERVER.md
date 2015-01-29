@@ -57,3 +57,10 @@ Seleccionamos la versión enterprise.
 ![](http://grabilla.com/0511d-448014df-ab5d-4211-a486-da87d5a74ae0.png)
 
 ![](http://grabilla.com/0511d-2f638b0e-cfc2-4363-aabb-9da993c56c43.png)
+
+![](http://grabilla.com/0511d-d40ba1a4-4ade-43c4-8292-3736f3a07f6e.png)
+
+MUY IMPORTANTE TENER BIEN LA ZONA HORARIA:
+
+![](http://grabilla.com/0511d-1e330a37-25b4-41dd-8650-acfe16f33e74.png)
+
