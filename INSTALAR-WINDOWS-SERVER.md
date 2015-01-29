@@ -80,3 +80,5 @@ Cambiar el nombre del equipo:
 
 
 ![](http://grabilla.com/0511d-f8a071d1-18bf-4ed1-ae8b-770e6809b0d5.png)
+
+![](http://grabilla.com/0511d-4c4a63fb-bd2f-453f-9488-296839b9e4cf.png)
