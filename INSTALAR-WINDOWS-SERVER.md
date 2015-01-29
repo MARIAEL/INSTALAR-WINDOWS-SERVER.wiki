@@ -95,4 +95,6 @@ CONFIGURAR OPCIONES MANUALMENTE
 
 ![](http://grabilla.com/0511d-d68e000c-ae31-4140-ad5d-bb3d05843909.png)
 
+DESCARGAR E INSTALAR ACTUALIZACIONES  de momento no hacemos nada.  
+
 
