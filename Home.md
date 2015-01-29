@@ -2,5 +2,16 @@ Para instalar Windows Server en nuestra máquina virtual hemos de verificar que 
 
 ![](http://grabilla.com/0511d-2f553467-a850-4996-9dc1-dc2befdc0f01.png)  
 
+![](http://grabilla.com/0511d-c8f4e4bd-d308-4df3-aa8e-ad16245f0a64.png)
 
+![](http://grabilla.com/0511d-354a1311-d40a-4266-8b1b-c8c3dc90c628.png)
 
+![](http://grabilla.com/0511d-aa0be192-007f-4865-9600-79fa7e29fcf4.png)
+
+![](http://grabilla.com/0511d-140336bd-081d-4590-8482-5eabaee1507e.png)
+
+![](http://grabilla.com/0511d-fd397b09-8fdb-4987-9a0e-502d2e7db6b8.png)
+
+![](http://grabilla.com/0511d-361d8c66-4445-41af-abf1-f8da7cce1fbc.png)
+
+![](http://grabilla.com/0511d-4c48a862-a895-4456-b491-045f5a89060f.png)
