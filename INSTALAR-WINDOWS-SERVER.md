@@ -74,3 +74,9 @@ Conexión de Area de red.
 
 ![](http://grabilla.com/0511d-ff2728e2-de7c-453a-aba5-460de2e1b95e.png)
 
+Cambiar el nombre del equipo:  
+
+![](http://grabilla.com/0511d-4f703903-ea54-4b22-b223-6afc71276f9e.png)
+
+
+
