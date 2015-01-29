@@ -14,4 +14,12 @@ Para instalar Windows Server en nuestra máquina virtual hemos de verificar que 
 
 ![](http://grabilla.com/0511d-361d8c66-4445-41af-abf1-f8da7cce1fbc.png)
 
-![](http://grabilla.com/0511d-4c48a862-a895-4456-b491-045f5a89060f.png)
+![](http://grabilla.com/0511d-4c48a862-a895-4456-b491-045f5a89060f.png)  
+
+Iniciar la máquina virtual y aparecerá esta pantalla:  
+
+![](http://grabilla.com/0511d-30d2951c-bbf7-441c-8610-b1baab9bc6dd.png)
+
+Hacer clic en el sobre del la derecha y nos seleccionar la ISO correspondiente  
+
+![](http://grabilla.com/0511d-d1ec1676-c805-4788-b16b-b9c3f1d10163.png)
