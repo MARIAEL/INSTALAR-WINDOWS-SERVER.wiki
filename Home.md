@@ -32,4 +32,11 @@ Hacer clic en el sobre del la derecha y nos seleccionar la ISO correspondiente
 
 No poner clave ni activar (así lo tendremos de prueba dos meses gratuitamente)  
 
-![](http://grabilla.com/0511d-930890ac-abf5-4b26-a1c2-fc0c6ccc6ebb.png)
+![](http://grabilla.com/0511d-930890ac-abf5-4b26-a1c2-fc0c6ccc6ebb.png)  
+
+En la siguiente pantalla que aparece le indicamos que no queremos informar la clave.  
+
+![](http://grabilla.com/0511d-31a13658-494a-46b9-b613-de342e7fbcda.png)  
+
+Seleccionamos la versión enterprise.  
+
