@@ -40,3 +40,10 @@ En la siguiente pantalla que aparece le indicamos que no queremos informar la cl
 
 Seleccionamos la versión enterprise.  
 
+![](http://grabilla.com/0511d-f80f6be9-cbc3-4612-b212-6c4acdd93e34.png)
+
+![](http://grabilla.com/0511d-92f218ee-f75f-4fc9-8c3e-8c9bd7b2f48e.png)
+
+![](http://grabilla.com/0511d-458ba38f-1190-4249-b2bb-faeed9bb0659.png)
+
+![](http://grabilla.com/0511d-8b8db5be-71d0-451e-be38-e84d23789543.png)
