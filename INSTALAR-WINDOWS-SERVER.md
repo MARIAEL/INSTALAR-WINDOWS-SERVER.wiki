@@ -54,3 +54,6 @@ Seleccionamos la versión enterprise.
 
 ![](http://grabilla.com/0511d-00b01a87-f4a6-4101-acbb-96cfe31381b7.png)
 
+![](http://grabilla.com/0511d-448014df-ab5d-4211-a486-da87d5a74ae0.png)
+
+![](http://grabilla.com/0511d-2f638b0e-cfc2-4363-aabb-9da993c56c43.png)
