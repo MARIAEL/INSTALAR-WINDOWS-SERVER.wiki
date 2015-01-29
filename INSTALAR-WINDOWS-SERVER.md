@@ -81,4 +81,18 @@ Cambiar el nombre del equipo:
 
 ![](http://grabilla.com/0511d-f8a071d1-18bf-4ed1-ae8b-770e6809b0d5.png)
 
-![](http://grabilla.com/0511d-4c4a63fb-bd2f-453f-9488-296839b9e4cf.png)
+![](http://grabilla.com/0511d-4c4a63fb-bd2f-453f-9488-296839b9e4cf.png)  
+
+![](http://grabilla.com/0511d-0799c14c-6b5d-40f1-8572-4d6057367fa0.png)
+
+CONFIGURAR OPCIONES MANUALMENTE  
+
+![](http://grabilla.com/0511d-a6de7a3b-fc41-44eb-abf6-2536d93295ec.png)
+
+![](http://grabilla.com/0511d-4d7d7edd-0944-4ac5-a6ab-b2433b03a3df.png)
+
+![](http://grabilla.com/0511d-28b2332f-647b-46e3-885e-c4e3c79f44c5.png)
+
+![](http://grabilla.com/0511d-d68e000c-ae31-4140-ad5d-bb3d05843909.png)
+
+
