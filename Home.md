@@ -23,3 +23,13 @@ Iniciar la máquina virtual y aparecerá esta pantalla:
 Hacer clic en el sobre del la derecha y nos seleccionar la ISO correspondiente  
 
 ![](http://grabilla.com/0511d-d1ec1676-c805-4788-b16b-b9c3f1d10163.png)
+
+![](http://grabilla.com/0511d-3520f2ab-fc44-4dc9-8302-c049beb4fe15.png)
+
+![](http://grabilla.com/0511d-43e3c47a-39fa-434a-b355-c44de47db1f6.png)
+
+![](http://grabilla.com/0511d-3dbe9877-5a84-49b8-b2a8-940e8daa4cd6.png)
+
+No poner clave ni activar (así lo tendremos de prueba dos meses gratuitamente)  
+
+![](http://grabilla.com/0511d-930890ac-abf5-4b26-a1c2-fc0c6ccc6ebb.png)
