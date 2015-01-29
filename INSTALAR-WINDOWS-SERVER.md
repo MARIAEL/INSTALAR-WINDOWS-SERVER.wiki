@@ -95,6 +95,13 @@ CONFIGURAR OPCIONES MANUALMENTE
 
 ![](http://grabilla.com/0511d-d68e000c-ae31-4140-ad5d-bb3d05843909.png)
 
-DESCARGAR E INSTALAR ACTUALIZACIONES  de momento no hacemos nada.  
+DESCARGAR E INSTALAR ACTUALIZACIONES  
+Hemos de cambiar de NAT  a ADAPTADOR PUENTE.  
+Para ello cambiamos la DNS ALTERNATIVA a 8.8.8.8  
+Luego volvemos a la pantalla general de nuestro Windows Server virtual y seleccionamos DISPOSITIVOS -- REDES --- y cambiamos de NAT a Adaptador Puente.  
+
+Ahora de nuevo BUSCAR ACTUALIZACIONES  
+
+ 
 
 
