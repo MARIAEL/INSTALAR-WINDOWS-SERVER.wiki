@@ -72,3 +72,5 @@ Conexión de Area de red.
 
 ![](http://grabilla.com/0511d-f6b86eef-7117-4fff-874f-9a23b45d611b.png)
 
+![](http://grabilla.com/0511d-ff2728e2-de7c-453a-aba5-460de2e1b95e.png)
+
