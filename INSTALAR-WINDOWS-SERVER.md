@@ -68,5 +68,5 @@ Conexión de Area de red.
 
 ![](http://grabilla.com/0511d-223ffdb8-1edd-4187-9835-4ebe67aff822.png)
 
-
+![](http://grabilla.com/0511d-502d0321-4982-4919-9214-413d9fe4bfc2.png)
 
